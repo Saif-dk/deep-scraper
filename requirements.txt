@@ -1,0 +1,8 @@
+requests
+beautifulsoup4
+lxml
+pandas
+matplotlib
+networkx
+# optional, for --render:
+# playwright
